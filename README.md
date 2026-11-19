@@ -24,7 +24,7 @@ OWNER OF THIS ACC : <a href="https://github.com/folzin" target="_blank">folzin</
 
 <a href="https://github.com/ChemicalShot" target="_blank">ChemicalShot</a> is wemmbu's number 1 fan! (minecraft youtuber / UNSTABLE SMP) 
 
-<a href="https://github.com/folzin" target="_blank">folzin</a> is jeff the killer number 1 fan and canon boyfriend!!!
+<a href="https://github.com/folzin" target="_blank">folzin</a> is waxwell's number 1 fan and canon boyfriend!!!
 
 <img width="1280" height="129" alt="Image" src="https://github.com/user-attachments/assets/194aa04d-6d03-499a-a544-e6e79a8636cc" />
 
